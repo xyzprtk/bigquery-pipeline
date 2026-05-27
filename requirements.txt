@@ -1,0 +1,9 @@
+requests>=2.31.0
+tenacity>=8.2.3
+pydantic>=2.5.3
+pydantic-settings>=2.1.0
+pandas>=2.1.4
+google-cloud-bigquery>=3.14.1
+python-dotenv>=1.0.0
+pytest>=7.4.4
+pytest-cov>=4.1.0
